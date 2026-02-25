@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/maui/global"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:barcode="clr-namespace:BarcodeScanning;assembly=BarcodeScanning.Native.Maui"
+             x:Class="Sandbox.Views.MauiPage"
+             x:DataType="MauiPageViewModel"
+             SafeAreaEdges="All"
+             Title="MauiPage">
+
+	<VerticalStackLayout>
+		<Label
+            Text="Welcome to Maui Page!"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />
+	</VerticalStackLayout>
+	
+</ContentPage>

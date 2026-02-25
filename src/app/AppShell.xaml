@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/maui/global"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       x:Class="Sandbox.AppShell">
+
+    <TabBar>
+        <Tab Title="Home">
+            <Tab.Icon>
+                <FontImageSource FontFamily="FaSolid" Glyph="{x:Static FaSolidIcons.House}" />
+            </Tab.Icon>
+            <ShellContent Title="Home" ContentTemplate="{DataTemplate MainPage}" Route="MainPage" />
+        </Tab>
+        <Tab Title="Maui">
+            <Tab.Icon>
+                <FontImageSource FontFamily="FaSolid" Glyph="{x:Static FaSolidIcons.Display}" />
+            </Tab.Icon>
+            <ShellContent Title="Maui" ContentTemplate="{DataTemplate MauiPage}" Route="MauiPage" />
+        </Tab>
+        <Tab Title="History">
+            <Tab.Icon>
+                <FontImageSource FontFamily="FaSolid" Glyph="{x:Static FaSolidIcons.ClockRotateLeft}" />
+            </Tab.Icon>
+            <ShellContent Title="History" ContentTemplate="{DataTemplate HistoryPage}" Route="HistoryPage" />
+        </Tab>
+    </TabBar>
+</Shell>
